@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>نظام الحضور والغياب - 1448 هـ</title>
+</head>
+
+<body>
+
+<div class="app-container">
+
+  <!-- Header -->
+  <header class="page-header">
+    <div class="header-content">
+      <h1 class="page-title">📋 نظام الحضور والغياب الإلكتروني</h1>
+      <p class="page-subtitle">العام الدراسي 1448 هـ</p>
+    </div>
+  </header>
+
+  <!-- Filters -->
+  <section class="filters-section">
+    <div class="filter-group">
+      <label for="sectionFilter">اختر الشعبة:</label>
+      <select id="sectionFilter" onchange="filterBySection()">
+        <option value="">جميع الشعب</option>
+        <option value="1A">1A</option>
+        <option value="1B">1B</option>
+        <option value="2A">2A</option>
+        <option value="2B">2B</option>
+        <option value="3A">3A</option>
+      </select>
+    </div>
+  </section>
+
+  <!-- Actions -->
+  <section class="actions-section">
+    <button class="btn btn-primary" onclick="exportToExcel()">
+      📥 تصدير Excel
+    </button>
+
+    <button class="btn btn-secondary" onclick="printTable()">
+      🖨 طباعة
+    </button>
+
+    <button class="btn btn-danger" onclick="resetAttendance()">
+      ♻ إعادة تعيين البيانات
+    </button>
+  </section>
+
+  <!-- Attendance Table Section -->
+  <section class="table-section">
+    <div id="attendanceTableContainer">
+      
+      <!-- سيتم إنشاء جدول الحضور هنا ديناميكياً من JavaScript -->
+
+    </div>
+  </section>
+
+</div>
+
+</body>
+</html>

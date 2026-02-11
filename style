@@ -1,0 +1,62 @@
+/* ===== TABLE CONTAINER ===== */
+.table-wrapper {
+  background: #fff;
+  border-radius: 12px;
+  border: 1px solid var(--gray-200);
+  overflow: hidden;
+}
+
+.table-scroll {
+  overflow-x: auto;
+}
+
+/* ===== TABLE ===== */
+.attendance-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 2000px;
+}
+
+.attendance-table th,
+.attendance-table td {
+  padding: 10px;
+  text-align: center;
+  font-size: 11px;
+}
+
+/* Sticky student name column */
+.student-name {
+  position: sticky;
+  right: 0;
+  background: var(--teal-lt);
+  z-index: 10;
+  font-weight: 700;
+  border-left: 2px solid var(--teal);
+}
+
+/* Week header */
+.week-header {
+  font-weight: 800;
+  color: var(--blue);
+  border-left: 2px solid var(--blue);
+}
+
+/* Empty state */
+.empty-box {
+  background: #fff;
+  padding: 60px;
+  border-radius: 16px;
+  border: 1px solid var(--gray-200);
+  text-align: center;
+}
+
+.empty-box h3 {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--navy);
+}
+
+.empty-box p {
+  font-size: 13px;
+  color: var(--gray-600);
+}
